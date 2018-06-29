@@ -49,3 +49,61 @@
 
 해당 문서는 문서 작성일인 2018. 6.29일 부터 적용되며, 변경사항, 추가, 삭제의 경우는 이 문서의 하단에 이력을 가입 할 것입니다
 
+
+***
+
+This document defines the collection, transfer, destruction, and use of personal information and rights required and collected by CameraWith
+
+***
+
+CameraWith is an application that allows you to take new pictures with previously taken pictures
+
+I fill out this document according to the privacy policy required by Google Play
+
+
+**1. Information We collect**
+ 
+* first, CameraWith uses Google Analytics
+
+    <a href="https://support.google.com/analytics/answer/6004245" title="U-crop">Google Analytics Privacy Policy</a> 
+
+    <a href="https://policies.google.com/technologies/partner-sites" title="U-crop">How Google uses information from sites or apps that use our services</a> 
+
+
+*  In addition, no personal information except this case is collected and stored. Therefore, there is no transfer of information and no disposal occurs
+
+      However information related to Google Analytics is subject to applicable regulations, 
+
+**2. Permission we require and How use this permission**
+* android.permission.CAMERA                 : Permission for use of camera. 
+
+    CameraWith can use that permission to use camera, adjust photo settings and camera settings in that app, and make the captured data inside the app
+* android.permission.READ_EXTERNAL_STORAGE  : Permission for read data stored in external storage
+
+    CameraWith can use that permission to search for photos stored on your device and use those photos. 
+* android.permission.WRITE_EXTERNAL_STORAGE : Permission for write data stored in external storage
+
+    CameraWith can save photos taken with this permission to your device
+
+
+**3. Release Permissions and Impact **
+
+Android 6.0+ devices can be revoked using the "Accessibility" item.
+
+ However, the app will not work unless you have the appropriate permissions.
+ 
+
+**4. Contact**
+
+If you have any questions about this document, please contact me at 
+
+- e-mail : asdfg3678@gmail.com
+
+**5. Update**
+
+This document will be applied from the date of document creation to 2018.6.29, and for changes, additions and deletions, history will be posted at the bottom of this document.
+
+
+
+
+
