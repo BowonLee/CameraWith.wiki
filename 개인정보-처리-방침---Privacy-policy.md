@@ -86,7 +86,7 @@ I fill out this document according to the privacy policy required by Google Play
     CameraWith can save photos taken with this permission to your device
 
 
-**3. Release Permissions and Impact **
+**3. Release Permissions and Impact**
 
 Android 6.0+ devices can be revoked using the "Accessibility" item.
 
